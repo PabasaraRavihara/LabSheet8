@@ -1,0 +1,12 @@
+body {
+  background-color: #f0f8ff;
+}
+
+.list-group-item.active {
+  background-color: #198754 !important;
+  border-color: #198754 !important;
+}
+
+.card-title small {
+  font-size: 0.8rem;
+}
